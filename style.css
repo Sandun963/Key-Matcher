@@ -1,0 +1,74 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial Black", sans-serif;
+  background: linear-gradient(135deg, #1d2b64, #f8cdda); /* gradient background */
+  color: white;
+}
+
+/* Game container */
+.container {
+  text-align: center;
+}
+
+/* Circle for letter */
+#circle {
+  width: 400px;   /* bigger circle */
+  height: 400px;  /* bigger circle */
+  border-radius: 50%;
+  background: black;
+  border: 8px solid #888;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+/* Letter inside circle */
+#letter {
+  font-size: 14rem; /* bigger letter */
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 0 15px #00f0ff, 0 0 25px #00f0ff; /* glowing effect */
+}
+
+/* Correct / incorrect flash */
+#circle.correct {
+  background-color: #007a00; /* brighter green */
+}
+#circle.incorrect {
+  background-color: #b30000; /* brighter red */
+}
+
+/* Info section for score & timer */
+#info {
+  margin-top: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 10px black, 0 0 20px black; /* readability against bg */
+}
+
+/* Score text */
+#score {
+  color: #00ff88;
+  /* text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88; */
+}
+
+/* Timer text */
+#timer {
+  color: #ff4444;
+  /* text-shadow: 0 0 10px #ff4444, 0 0 20px #ff4444; */
+}
